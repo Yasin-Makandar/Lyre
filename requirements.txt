@@ -1,0 +1,4 @@
+mediapipe>=1.5
+opencv-contrib-python>=5.0
+numpy
+sounddevice
